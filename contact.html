@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Inquiries & Registration - EduVerse</title>
+
+    <!-- SEO METADATA -->
+    <meta name="description" content="Submit enrollment inquiries to the EduVerse Academic Registry. Complete our multi-step application form for curriculum registration.">
+    <meta name="keywords" content="contact registrar, academic registration form, multi step enrollment, program tracks admission">
+
+    <!-- STYLESHEET -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER & NAVIGATION -->
+<header>
+    <h1>EduVerse</h1>
+    <button class="mobile-menu-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="contact-hero">
+    <div class="hero-content">
+        <h2>Academic Registry</h2>
+        <p>Connect with our admissions office or request corporate training solutions. 🚀</p>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+
+    <!-- LEFT INFO CARD -->
+    <div class="contact-info">
+        <h3>📍 Registrar Campus</h3>
+        <p>EduVerse Academic Hub, Technology Corridor, India</p>
+
+        <h3>📧 Admissions Office</h3>
+        <p>admissions@eduverse.com</p>
+
+        <h3>📞 Registrar Helpline</h3>
+        <p>+91 98765 43210</p>
+
+        <h3>⏰ Administrative Hours</h3>
+        <p>Monday - Saturday (09:00 - 18:00 IST)</p>
+
+        <!-- DYNAMIC SUMMARY CARD -->
+        <div class="summary-card">
+            <h4>Application Summary <span>Pending</span></h4>
+            <p>Candidate: <span id="summary-name">Not Specified</span></p>
+            <p>Email: <span id="summary-email">Not Specified</span></p>
+            <p>Curriculum Track: <span id="summary-track">Not Selected</span></p>
+            <p>Status: <span style="color: var(--color-accent); font-weight: 700;">In Progress</span></p>
+        </div>
+    </div>
+
+    <!-- RIGHT REGISTRATION / BOOKING FORM -->
+    <form novalidate>
+        <h2>Admissions Inquiry ✉️</h2>
+
+        <!-- STEP PROGRESS BAR -->
+        <div class="step-progress">
+            <div class="step-progress-line"></div>
+            <div class="step-indicator active" data-step="1">1<span>Profile</span></div>
+            <div class="step-indicator" data-step="2">2<span>Program</span></div>
+            <div class="step-indicator" data-step="3">3<span>Inquiry</span></div>
+        </div>
+
+        <!-- STEP 1: PERSONAL PROFILE -->
+        <div class="form-step active" data-step="1">
+            <div class="form-group">
+                <input type="text" id="name" placeholder="Full Legal Name" required>
+                <span class="error-message">Legal name is required.</span>
+            </div>
+
+            <div class="form-group">
+                <input type="email" id="email" placeholder="Institutional Email Address" required>
+                <span class="error-message">Please enter a valid institutional email.</span>
+            </div>
+
+            <div class="form-navigation">
+                <div></div> <!-- Empty div to push button to the right -->
+                <button type="button" class="btn btn-primary next-step">Next Step &rarr;</button>
+            </div>
+        </div>
+
+        <!-- STEP 2: PROGRAM TRACK -->
+        <div class="form-step" data-step="2">
+            <div class="form-group">
+                <select id="course" required>
+                    <option value="" disabled selected>Select Curriculum Track</option>
+                    <option value="html">Semantic Web Layouts</option>
+                    <option value="css">Stylesheet Architectures</option>
+                    <option value="js">Interactive Client Logic</option>
+                    <option value="python">Algorithmic Development</option>
+                    <option value="general">General Administrative Inquiry</option>
+                </select>
+                <span class="error-message">Please select a curriculum track.</span>
+            </div>
+
+            <div class="form-group">
+                <input type="text" id="subject" placeholder="Inquiry Subject" required>
+                <span class="error-message">Inquiry subject is required.</span>
+            </div>
+
+            <div class="form-navigation">
+                <button type="button" class="btn btn-secondary prev-step">&larr; Back</button>
+                <button type="button" class="btn btn-primary next-step">Next Step &rarr;</button>
+            </div>
+        </div>
+
+        <!-- STEP 3: DETAILED INQUIRY -->
+        <div class="form-step" data-step="3">
+            <div class="form-group">
+                <textarea id="message" placeholder="Detailed Message Content..." rows="5" required></textarea>
+                <span class="error-message">Message content cannot be empty.</span>
+            </div>
+
+            <div class="form-navigation">
+                <button type="button" class="btn btn-secondary prev-step">&larr; Back</button>
+                <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+            </div>
+        </div>
+    </form>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 EduVerse | Academic Board. All Rights Reserved.</p>
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>

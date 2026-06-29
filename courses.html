@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Curricula - EduVerse</title>
+
+    <!-- SEO METADATA -->
+    <meta name="description" content="Explore our professional software engineering courses. Aligning coding education with modern web architecture and programming standards.">
+    <meta name="keywords" content="academic software courses, HTML syllabus, advanced CSS course, study javascript logic, algorithmic python programming">
+
+    <!-- STYLESHEET -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER & NAVIGATION -->
+<header>
+    <h1>EduVerse</h1>
+    <button class="mobile-menu-toggle" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html" class="active">Courses</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="course-hero">
+    <div class="hero-content">
+        <h2>Academic Programs</h2>
+        <p>Systematic, high-fidelity curriculums engineered to cultivate industrial-grade computational competencies.</p>
+    </div>
+</section>
+
+<!-- SEARCH & FILTER SYSTEM -->
+<div class="filter-container">
+    <div class="search-wrapper">
+        <input type="text" class="search-input" placeholder="Search curriculums..." aria-label="Search courses">
+    </div>
+    
+    <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All Disciplines</button>
+        <button class="filter-btn" data-filter="web">Web Architecture</button>
+        <button class="filter-btn" data-filter="programming">Software Science</button>
+    </div>
+</div>
+
+<!-- COURSES GRID -->
+<section class="courses-section">
+
+    <!-- HTML COURSE -->
+    <div class="course-card" data-category="web">
+        <img src="images/html.png" alt="Semantic Web Architecture Course">
+        <div class="course-details">
+            <span class="course-tag">Web Architecture</span>
+            <h3>Semantic Web Layouts</h3>
+            <p>Establish structural page patterns. Master accessibility standards (WCAG), document outline hierarchies, semantic HTML5, and web crawler index configurations.</p>
+            <button class="enroll-btn">Enroll Now</button>
+        </div>
+    </div>
+
+    <!-- CSS COURSE -->
+    <div class="course-card" data-category="web">
+        <img src="images/css.png" alt="Interface Layout and Stylesheet Architecture Course">
+        <div class="course-details">
+            <span class="course-tag">Web Architecture</span>
+            <h3>Stylesheet Architectures</h3>
+            <p>Design complex, fluid layouts. Master CSS custom properties, grid layouts, flexbox dimensions, media-query rules, transformations, and transition performance optimization.</p>
+            <button class="enroll-btn">Enroll Now</button>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT COURSE -->
+    <div class="course-card" data-category="web">
+        <img src="images/js.png" alt="Computational Logic & Event-Driven Systems Course">
+        <div class="course-details">
+            <span class="course-tag">Web Architecture</span>
+            <h3>Interactive Client Logic</h3>
+            <p>Engage with client-side logic execution. Master dynamic DOM manipulation, execution context stacks, event loops, async operations, APIs, and state mutations.</p>
+            <button class="enroll-btn">Enroll Now</button>
+        </div>
+    </div>
+
+    <!-- PYTHON COURSE -->
+    <div class="course-card" data-category="programming">
+        <img src="images/python.png" alt="Algorithmic Scripting and Data Structures Course">
+        <div class="course-details">
+            <span class="course-tag">Software Science</span>
+            <h3>Algorithmic Development</h3>
+            <p>Develop structured backend applications. Comprehend procedural workflows, object-oriented concepts, fundamental data structures, memory profiling, and algorithm implementations.</p>
+            <button class="enroll-btn">Enroll Now</button>
+        </div>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 EduVerse | Academic Board. All Rights Reserved.</p>
+</footer>
+
+<!-- JS LINK -->
+<script src="script.js"></script>
+
+</body>
+</html>
